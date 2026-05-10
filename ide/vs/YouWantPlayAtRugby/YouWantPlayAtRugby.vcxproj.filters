@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+    <ItemGroup>
+        <Filter Include="header">
+            <UniqueIdentifier>{20FAF4B6-506E-4FFC-BBB5-274680F761ED}</UniqueIdentifier>
+            <Extensions>h;hpp</Extensions>
+        </Filter>
+        <Filter Include="resource">
+            <UniqueIdentifier>{41AE5A15-763F-4BFD-A43D-A7DB0176F0A0}</UniqueIdentifier>
+            <Extensions>hlsl;jpg;jpeg;png;wav;mp3;ico;dds;rc;obj</Extensions>
+        </Filter>
+        <Filter Include="source">
+            <UniqueIdentifier>{0AAD1A16-BE51-46A1-8E8C-C5B355C1A66F}</UniqueIdentifier>
+            <Extensions>cpp;c</Extensions>
+        </Filter>
+    </ItemGroup>
+    <ItemGroup>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\AttackingCondition.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\AttackingPlayerState.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\Ball.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\BallPlayerState.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\DefendingCondition.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\DefendingPlayerState.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\main.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\pch.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\PenaltyScene.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\Player.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\RugbyScene.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClCompile Include="..\..\..\src\YouWantPlayAtRugby\WaitingPassPlayerState.cpp">
+            <Filter>source</Filter>
+        </ClCompile>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\AttackingCondition.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\AttackingPlayerState.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\Ball.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\BallPlayerState.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\DefendingCondition.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\DefendingPlayerState.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\main.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\pch.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\PenaltyScene.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\Player.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\resource.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\RugbyScene.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <ClInclude Include="..\..\..\src\YouWantPlayAtRugby\WaitingPassPlayerState.h">
+            <Filter>header</Filter>
+        </ClInclude>
+        <None Include="..\..\..\src\YouWantPlayAtRugby\app.ico">
+            <Filter>resource</Filter>
+        </None>
+        <None Include="..\..\..\src\YouWantPlayAtRugby\app.rc">
+            <Filter>resource</Filter>
+        </None>
+        <None Include="..\..\..\src\YouWantPlayAtRugby\small.ico">
+            <Filter>resource</Filter>
+        </None>
+    </ItemGroup>
+</Project>
